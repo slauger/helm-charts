@@ -83,7 +83,7 @@ influxdb:
   enabled: false
   image:
     repository: influxdb
-    tag: "1.13.1-alpine"
+    tag: "1.13.2-alpine"
     pullPolicy: IfNotPresent
   # Additional environment variables (INFLUXDB_* config overrides)
   extraEnv: []
