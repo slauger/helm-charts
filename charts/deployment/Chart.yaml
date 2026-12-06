@@ -2,7 +2,7 @@ apiVersion: v2
 name: deployment
 description: Kubernetes deployment chart with Envoy proxy sidecar for TLS termination
 type: application
-version: 0.1.0
+version: 0.2.0
 appVersion: "1.16.0"
 keywords:
   - deployment
