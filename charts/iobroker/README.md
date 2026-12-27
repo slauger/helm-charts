@@ -26,7 +26,7 @@ helm install iobroker slauger/iobroker -n iobroker --create-namespace \
 
 | Key | Default | Description |
 |-----|---------|-------------|
-| `image.repository` / `image.tag` | `buanet/iobroker` / appVersion | Image |
+| `image.repository` / `image.tag` | `buanet/iobroker` / appVersion | Image; the tag may carry a digest (`v12.0.0@sha256:...`) |
 | `timezone` | `Europe/Berlin` | `TZ` |
 | `packages` | yahka dependencies | Debian packages (`PACKAGES`) |
 | `extraEnv` | `[]` | Additional environment variables |
